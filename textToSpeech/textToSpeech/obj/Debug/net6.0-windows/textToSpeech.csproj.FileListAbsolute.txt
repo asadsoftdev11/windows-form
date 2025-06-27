@@ -1,0 +1,17 @@
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\bin\Debug\net6.0-windows\textToSpeech.exe
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\bin\Debug\net6.0-windows\textToSpeech.deps.json
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\bin\Debug\net6.0-windows\textToSpeech.runtimeconfig.json
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\bin\Debug\net6.0-windows\textToSpeech.dll
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\bin\Debug\net6.0-windows\textToSpeech.pdb
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\obj\Debug\net6.0-windows\textToSpeech.csproj.AssemblyReference.cache
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\obj\Debug\net6.0-windows\textToSpeech.Form1.resources
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\obj\Debug\net6.0-windows\textToSpeech.csproj.GenerateResource.cache
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\obj\Debug\net6.0-windows\textToSpeech.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\obj\Debug\net6.0-windows\textToSpeech.AssemblyInfoInputs.cache
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\obj\Debug\net6.0-windows\textToSpeech.AssemblyInfo.cs
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\obj\Debug\net6.0-windows\textToSpeech.csproj.CoreCompileInputs.cache
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\obj\Debug\net6.0-windows\textToSpeech.dll
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\obj\Debug\net6.0-windows\refint\textToSpeech.dll
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\obj\Debug\net6.0-windows\textToSpeech.pdb
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\obj\Debug\net6.0-windows\textToSpeech.genruntimeconfig.cache
+C:\Users\hc\source\repos\textToSpeech\textToSpeech\obj\Debug\net6.0-windows\ref\textToSpeech.dll
